@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Data files (large)
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+!**/Datasets/*.csv
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+models/
+
+# Logs
+*.log
+logs/
+wandb/
+mlruns/
+
+# Docker
+*.tar
+
+# Vector DB local storage
+chroma_db/
+faiss_index/
