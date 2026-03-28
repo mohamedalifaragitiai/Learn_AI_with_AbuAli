@@ -262,3 +262,8 @@ Before replacing a production model, validate that the new model actually perfor
 - [Designing Machine Learning Systems (Chip Huyen)](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/)
 - [Made With ML — MLOps Course](https://madewithml.com/)
 - [Evidently AI — Open Source ML Monitoring](https://www.evidentlyai.com/)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

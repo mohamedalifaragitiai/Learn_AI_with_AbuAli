@@ -702,3 +702,7 @@ if __name__ == "__main__":
     print("  - ChromaRetriever or PineconeRetriever for search")
     print("  - Real tool implementations for your use case")
     print("=" * 60)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

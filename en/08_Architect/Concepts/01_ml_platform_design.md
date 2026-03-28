@@ -229,3 +229,8 @@ Applied teams own:
 - "Machine Learning Design Patterns" (Lakshmanan et al.) — Reusable patterns for ML systems
 - "Building Machine Learning Pipelines" (Hapke & Nelson) — End-to-end pipeline design
 - Google's ML Platform whitepaper — Large-scale platform lessons
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

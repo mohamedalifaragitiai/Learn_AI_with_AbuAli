@@ -197,3 +197,7 @@ class EmbeddingCache:
 
 if __name__ == "__main__":
     demo_semantic_search()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

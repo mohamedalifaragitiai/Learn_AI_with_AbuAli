@@ -185,3 +185,8 @@ Always present ROI as a range (pessimistic, expected, optimistic) to communicate
 - "Responsible AI in Practice" — governance implementation guides
 - "The Build Trap" (Melissa Perri) — avoiding feature factories (applies to AI features too)
 - "Leading Change" (John Kotter) — foundational change management framework
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

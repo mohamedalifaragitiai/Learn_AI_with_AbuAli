@@ -312,3 +312,7 @@ best possible behavior or path it should take in a specific situation.
 if __name__ == "__main__":
     import numpy as np  # noqa: F811
     demo_chunking()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

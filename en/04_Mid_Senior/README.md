@@ -122,3 +122,8 @@ graph LR
 ---
 
 **Previous Level:** [03_Junior ←](../03_Junior/) | **Next Level:** [05_Senior →](../05_Senior/)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

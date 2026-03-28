@@ -125,3 +125,8 @@ graph LR
 ---
 
 **Previous Level:** [02_Graduate ←](../02_Graduate/) | **Next Level:** [04_Mid_Senior — RAG Systems & LLM Integration →](../04_Mid_Senior/)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

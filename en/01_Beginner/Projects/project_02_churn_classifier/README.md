@@ -35,3 +35,8 @@ graph LR
 2. Use class_weight='balanced' in models
 3. Build a cost-sensitive evaluation
 4. Create a customer risk scoring system
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

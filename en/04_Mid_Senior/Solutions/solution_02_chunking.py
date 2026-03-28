@@ -67,3 +67,7 @@ def exercise_4_add_metadata(chunks, source):
         }
         for i, chunk in enumerate(chunks)
     ]
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

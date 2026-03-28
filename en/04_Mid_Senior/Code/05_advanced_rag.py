@@ -322,3 +322,7 @@ def demo_hybrid_search():
 
 if __name__ == "__main__":
     demo_hybrid_search()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

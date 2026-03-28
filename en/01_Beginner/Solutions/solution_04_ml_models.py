@@ -63,3 +63,7 @@ def exercise_4_best_threshold(model, X_test, y_test):
             best_threshold = round(t, 2)
 
     return best_threshold, best_f1
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

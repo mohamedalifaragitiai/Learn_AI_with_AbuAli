@@ -105,3 +105,8 @@ This is the foundation of Naive Bayes classifiers.
 2. **Ignoring class imbalance** — 99% accuracy is meaningless if 99% of data is one class
 3. **Multiple comparisons** — testing many features increases false positive rate
 4. **Small sample sizes** — results are unreliable with too little data
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

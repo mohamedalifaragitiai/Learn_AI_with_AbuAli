@@ -225,3 +225,7 @@ def demo_vector_stores():
 
 if __name__ == "__main__":
     demo_vector_stores()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

@@ -336,3 +336,7 @@ if __name__ == "__main__":
     print("Starting ML Serving API on http://localhost:8000")
     print("Interactive docs at http://localhost:8000/docs")
     uvicorn.run(app, host="0.0.0.0", port=8000)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

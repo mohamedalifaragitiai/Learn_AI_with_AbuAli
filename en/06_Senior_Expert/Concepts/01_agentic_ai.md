@@ -253,3 +253,8 @@ Evaluating agents is harder than evaluating single LLM calls.
 ---
 
 **Next:** [02_memory_systems.md](02_memory_systems.md) — Designing memory architectures for agents
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

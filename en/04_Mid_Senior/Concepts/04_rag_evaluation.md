@@ -170,3 +170,8 @@ For each question:
 | Wrong granularity | Chunks too big or too small | Experiment with chunk sizes |
 | Hallucination | Model adds info not in context | Strengthen grounding prompt, lower temp |
 | Abstention failure | Says "I don't know" when answer IS in context | Improve retrieval recall |
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

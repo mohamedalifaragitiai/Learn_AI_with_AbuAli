@@ -271,3 +271,8 @@ The agent calibrates its confidence and communicates uncertainty:
 - "Adaptive-RAG: Learning to Adapt Retrieval-Augmented LLMs" (Jeong et al., 2024)
 - "CRAG: Corrective Retrieval-Augmented Generation" (Yan et al., 2024)
 - "From Local to Global: A Graph RAG Approach" (Microsoft Research, 2024)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

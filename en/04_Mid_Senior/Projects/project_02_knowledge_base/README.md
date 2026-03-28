@@ -53,3 +53,8 @@ See `main.py` for the complete implementation.
 3. Add conversation history for follow-up questions
 4. Build a Streamlit or Gradio UI
 5. Add admin dashboard for monitoring query patterns
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

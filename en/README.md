@@ -138,3 +138,8 @@ We welcome contributions! See [CONTRIBUTING.md](../CONTRIBUTING.md) for guidelin
 ## License
 
 This project is licensed under the MIT License — see [LICENSE](../LICENSE) for details.
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

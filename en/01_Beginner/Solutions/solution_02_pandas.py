@@ -42,3 +42,7 @@ def exercise_4_filter_and_sort(df):
         .sort_values("salary", ascending=False)
         [["name", "salary", "performance_score"]]
     )
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

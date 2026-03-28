@@ -249,3 +249,7 @@ if __name__ == "__main__":
 
     # Step 6 (optional): Merge for deployment
     # merge_and_save(model, tokenizer)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

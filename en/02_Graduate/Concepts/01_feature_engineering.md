@@ -199,3 +199,8 @@ Before building your model, walk through this checklist:
 - [sklearn Pipeline User Guide](https://scikit-learn.org/stable/modules/compose.html)
 - [Feature Engineering and Selection (book by Kuhn & Johnson)](http://www.feat.engineering/)
 - [Kaggle Feature Engineering Course](https://www.kaggle.com/learn/feature-engineering)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

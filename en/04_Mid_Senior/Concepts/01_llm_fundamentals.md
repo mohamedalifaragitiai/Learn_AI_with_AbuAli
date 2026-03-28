@@ -160,3 +160,8 @@ answer = response.content[0].text
 | Claude Sonnet input (1M) | $3.00 | Prompt compression |
 
 **Rule of thumb:** Embedding is cheap. Generation is expensive. Optimize generation.
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

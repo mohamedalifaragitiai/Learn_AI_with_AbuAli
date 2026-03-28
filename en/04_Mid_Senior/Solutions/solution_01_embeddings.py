@@ -44,3 +44,7 @@ def exercise_4_batch_dedup(texts, embedder, threshold=0.95):
                 keep[j] = False
 
     return [t for t, k in zip(texts, keep) if k]
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

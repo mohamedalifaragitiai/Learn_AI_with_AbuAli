@@ -49,3 +49,8 @@ We use a synthetic dataset (generated in-code) that mimics real estate data:
 2. Try regularized regression (Ridge, Lasso)
 3. Experiment with feature selection
 4. Build a simple prediction API
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

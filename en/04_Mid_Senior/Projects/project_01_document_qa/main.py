@@ -383,3 +383,7 @@ A faithfulness score below 0.8 usually indicates hallucination problems.""",
 
 if __name__ == "__main__":
     main()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

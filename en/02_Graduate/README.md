@@ -117,3 +117,8 @@ graph LR
 ---
 
 **Previous Level:** [01_Beginner ←](../01_Beginner/) | **Next Level:** [03_Junior — APIs, Deployment & MLOps →](../03_Junior/)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

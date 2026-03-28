@@ -127,3 +127,8 @@ graph LR
 ---
 
 **Previous Level:** [04_Mid_Senior ←](../04_Mid_Senior/) | **Next Level:** [06_Senior_Expert →](../06_Senior_Expert/)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

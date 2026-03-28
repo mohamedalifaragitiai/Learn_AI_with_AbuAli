@@ -70,3 +70,7 @@ if __name__ == "__main__":
     exercise_3_scatter_with_insights(df)
 
     print("\nCheck generated PNG files for your plots!")
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

@@ -155,3 +155,8 @@ graph TD
 - **Latency:** End-to-end response time (target: <3s for interactive)
 - **Cost per query:** Embedding + retrieval + generation cost
 - **Throughput:** Queries per second
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

@@ -139,3 +139,8 @@ graph LR
 **Previous Level:** [08_Architect ←](../08_Architect/)
 
 > This level is ongoing. The field evolves rapidly — revisit topics as new research emerges. Contribute back to this curriculum as you learn.
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

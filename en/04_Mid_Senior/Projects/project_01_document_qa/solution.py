@@ -356,3 +356,7 @@ The best strategy depends on your document type and use case.""",
 
 if __name__ == "__main__":
     main()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

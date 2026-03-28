@@ -55,3 +55,7 @@ if __name__ == "__main__":
     exercise_2_correlation_heatmap(df)
     exercise_3_scatter_with_insights(df)
     print("All plots saved!")
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

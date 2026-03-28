@@ -203,3 +203,7 @@ print("""
 4. Feature scaling is critical for gradient descent convergence
 5. sklearn handles all this for you — but understanding the math helps debugging
 """)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

@@ -467,3 +467,7 @@ if __name__ == "__main__":
     print("  - Traces exported to your OTLP backend")
     print("  - Structured logs in JSON format to stdout")
     print("=" * 60)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

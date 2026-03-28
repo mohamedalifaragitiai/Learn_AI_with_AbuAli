@@ -180,3 +180,8 @@ Always evaluate the fine-tuned model against:
 ---
 
 **Next:** [02_llm_evaluation.md](02_llm_evaluation.md) — Evaluating LLM quality with HELM, human eval, and LLM-as-judge
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

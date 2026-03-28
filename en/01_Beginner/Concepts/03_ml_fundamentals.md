@@ -185,3 +185,8 @@ from sklearn.model_selection import cross_val_score
 scores = cross_val_score(model, X, y, cv=5, scoring='f1')
 print(f"F1: {scores.mean():.3f} ± {scores.std():.3f}")
 ```
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

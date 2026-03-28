@@ -30,3 +30,7 @@ def exercise_4_euclidean_distance(a, b):
 def exercise_5_matrix_operations(A, B):
     result = A @ B
     return result.sum(axis=1)
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

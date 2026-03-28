@@ -65,3 +65,8 @@ python main.py
 3. Add streaming responses
 4. Deploy as a Dockerized API
 5. Add metadata filtering (date, source type)
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

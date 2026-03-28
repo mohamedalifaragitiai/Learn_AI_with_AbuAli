@@ -135,3 +135,8 @@ np.random.seed(42)
 2. Practice dictionary manipulation (you'll use this for configs)
 3. Get comfortable with list comprehensions
 4. Read error messages carefully — they tell you exactly what's wrong
+
+
+---
+
+*Written by **Mohamed Ali (AbuAli)***

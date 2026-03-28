@@ -320,3 +320,7 @@ def demo_simple_rag():
 
 if __name__ == "__main__":
     demo_simple_rag()
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

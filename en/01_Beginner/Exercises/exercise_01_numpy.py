@@ -138,3 +138,7 @@ if __name__ == "__main__":
         print(f"✗ Exercise 5 failed: {e}")
 
     print(f"\nResults: {passed}/{total} passed")
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

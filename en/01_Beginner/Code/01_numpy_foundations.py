@@ -175,3 +175,7 @@ X_norm = normalize_features(X_raw)
 print(f"\nNormalized features:\n{X_norm}")
 
 print("\n--- NumPy Foundations Complete ---")
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)

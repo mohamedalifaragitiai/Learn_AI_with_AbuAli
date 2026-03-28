@@ -216,3 +216,7 @@ if __name__ == "__main__":
     print(f"  Mean R²: {cv_scores.mean():.4f} ± {cv_scores.std():.4f}")
 
     print("\n✓ Project complete!")
+
+
+# ---
+# Written by Mohamed Ali (AbuAli)
